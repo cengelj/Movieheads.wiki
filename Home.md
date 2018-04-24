@@ -5,6 +5,7 @@ App Description:
 Contributions:
 
 Lead developer: Joey Cengel
+
 Junior Developers: Bennett Smolen, Justin Wootton
 
 Design Team: Caroline Borgia, Gabriel Walsh-Shore, Simone Mutz
