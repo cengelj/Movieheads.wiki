@@ -1,6 +1,6 @@
-Welcome to the Movieheads wiki!
+# Welcome to the Movieheads wiki!
 
-App Description:
+## App Description:
 
 An app for rating movies and viewing ratings for movies based on non-traditional categories. Specifically
 
@@ -15,7 +15,7 @@ An app for rating movies and viewing ratings for movies based on non-traditional
 
 With the idea being that it's like reading a review but without all the spoilers!
 
-Contributions:
+## Contributions:
 
 Lead developer: Joey Cengel
 
