@@ -2,6 +2,19 @@ Welcome to the Movieheads wiki!
 
 App Description:
 
+An app for rating movies and viewing ratings for movies based on non-traditional categories. Specifically
+
+* Humor
+* Drama
+* Writing
+* Acting
+* Visual Effects
+* Action
+* Horror
+* Plot Complexity
+
+With the idea being that it's like reading a review but without all the spoilers!
+
 Contributions:
 
 Lead developer: Joey Cengel
